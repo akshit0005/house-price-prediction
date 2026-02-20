@@ -10,7 +10,9 @@ The objective was to build the full workflow from raw CSV to a trained, reproduc
 Dataset
 
 -Dataset: Ames Housing Dataset
+
 -Target variable: SalePrice
+
 -Final dataset size after cleaning: 1456 houses
 
 Workflow
